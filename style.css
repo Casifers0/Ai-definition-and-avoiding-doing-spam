@@ -1,0 +1,48 @@
+/* Change these variables to match your other pages */
+:root{color-scheme:light;--paper:#fbfcff;--card:#fff;--ink:#1d2b53;--line:#dbe4f5;--blue:#2456c7;--mark:#ffe66d;--red:#c0362c;--green:#1d7a4f}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#121829;--card:#1a2238;--ink:#e8edfb;--line:#232d49;--blue:#8fb1ff;--mark:#66581a;--red:#ff8b80;--green:#6fd6a3}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:1.08rem/1.65 "Source Sans 3",system-ui,sans-serif;background:var(--paper) linear-gradient(var(--line) 1px,transparent 1px) 0 0/100% 28px}
+h1,h2,h3,.brand,.flow button{font-family:Kalam,cursive;line-height:1.25}
+h1{font-size:clamp(2rem,6vw,3.2rem);margin:0 0 .5rem}
+h2{margin-top:0}
+a{color:var(--blue)}
+.site-header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1.5rem;padding:1rem max(1rem,calc(50% - 26rem));background:var(--card);border-bottom:2px solid var(--ink)}
+.brand{font-size:1.4rem;font-weight:700;text-decoration:none;color:var(--ink)}
+nav{display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center}
+nav a{text-decoration:none;color:var(--ink);background:linear-gradient(var(--mark),var(--mark)) 0 90%/0 .5em no-repeat;transition:background-size .25s}
+nav a:hover,nav a:focus-visible{background-size:100% .5em}
+main{max-width:54rem;margin:auto;padding:0 1rem}
+section{padding:2.5rem 0;scroll-margin-top:1rem}
+.sketch{background:var(--card);border:2px solid var(--ink);border-radius:255px 15px 225px 15px/15px 225px 15px 255px;box-shadow:4px 4px 0 var(--ink);padding:1.2rem 1.5rem;transition:transform .2s,box-shadow .2s}
+article.sketch:hover,.flow button:hover{transform:translate(-2px,-2px) rotate(-.6deg);box-shadow:7px 7px 0 var(--blue)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem}
+.flow{list-style:none;padding:0;max-width:34rem;margin:1.5rem auto;counter-reset:step}
+.flow>li{counter-increment:step}
+.flow>li:not(:last-child)::after{content:"↓";display:block;text-align:center;font:2rem Kalam,cursive;color:var(--blue)}
+.flow button{width:100%;color:var(--ink);font-size:1.25rem;cursor:pointer}
+.flow button::before{content:counter(step) ". "}
+.flow button[aria-expanded="true"]{background:var(--mark)}
+.flow ul{margin:.9rem 0 0;border-left:3px dashed var(--blue)}
+.loop{text-align:center;color:var(--red);font-family:Kalam,cursive}
+label{display:block;font-weight:600}
+textarea{width:100%;font:inherit;color:var(--ink);background:var(--paper);border:2px solid var(--ink);border-radius:8px;padding:.7rem;resize:vertical}
+.buttons{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:.8rem}
+.action{font:600 1rem "Source Sans 3",sans-serif;cursor:pointer;padding:.55rem 1.1rem;border:2px solid var(--ink);border-radius:12px 4px;background:var(--ink);color:var(--card)}
+.action.plain{background:var(--card);color:var(--ink)}
+.action:hover{background:var(--mark);color:var(--ink)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+#result strong{font:700 1.5rem Kalam,cursive}
+.spam{color:var(--red)}.ham{color:var(--green)}
+.limits li{margin-bottom:.4rem;padding:0 .4rem}
+.limits li:hover{background:var(--mark)}
+footer{text-align:center;padding:1.5rem;border-top:2px solid var(--ink);background:var(--card)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Footer signature */
+footer p{margin:0 0 1rem}
+.signature{display:inline-flex;flex-direction:column;align-items:center;padding:.8rem 2rem;margin-bottom:.4rem}
+.signature:hover{transform:rotate(-1deg);box-shadow:7px 7px 0 var(--blue)}
+.signature .name{font:700 1.5rem Kalam,cursive;background:linear-gradient(transparent 62%,var(--mark) 62%)}
+.signature .grade{font:700 1.25rem "Aref Ruqaa",serif;color:var(--blue)}

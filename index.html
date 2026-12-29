@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2/A programming project Abdallah Mohamed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Aref+Ruqaa:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">AI chatbox</a>
+  <nav aria-label="Main">
+    <!-- Add links to your other pages here -->
+    <a href="#ai">What is AI?</a>
+    <a href="#steps">The steps</a>
+    <a href="#try">Try the rules</a>
+    <a href="#limits">Limits</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>How do you teach a computer to spot spam?</h1>
+    <p>One way is to write every rule yourself. This page shows how that works.</p>
+  </section>
+
+  <section id="ai">
+    <h2>What is artificial intelligence?</h2>
+    <p>Artificial Intelligence (AI) is the field of building computer systems that do tasks we usually link with human intelligence, such as understanding language, recognising images, making decisions and solving problems.</p>
+    <div class="cards">
+      <article class="sketch">
+        <h3>Rule-based approach</h3>
+        <p>A person decides the logic and writes it as <code>if … then</code> statements. Early AI systems, called expert systems, worked like this.</p>
+      </article>
+    </div>
+    <p>Classifying email with hand-written rules is <strong>traditional programming</strong>: data and rules go in, answers come out.</p>
+  </section>
+
+  <section id="steps">
+    <h2>The programmer’s steps</h2>
+    <p>Select a step to see the programmer’s tasks.</p>
+    <ol class="flow">
+      <li><button class="sketch" aria-expanded="true">Study the problem</button>
+        <ul><li>Read examples of spam and normal email.</li><li>Define what counts as spam.</li></ul></li>
+      <li><button class="sketch" aria-expanded="false">Write the rules</button>
+        <ul hidden><li>List suspicious words, links and punctuation.</li><li>Give each rule a score and pick a spam threshold.</li></ul></li>
+      <li><button class="sketch" aria-expanded="false">Code the program</button>
+        <ul hidden><li>Turn each rule into a condition.</li><li>Add the scores and return “Spam” or “Not spam”.</li></ul></li>
+      <li><button class="sketch" aria-expanded="false">Test with emails</button>
+        <ul hidden><li>Run emails whose correct label is already known.</li><li>Count missed spam and wrongly blocked email.</li></ul></li>
+      <li><button class="sketch" aria-expanded="false">Deploy and monitor</button>
+        <ul hidden><li>Add the filter to the mail system.</li><li>Collect user reports of mistakes.</li></ul></li>
+    </ol>
+    <p class="loop">↺ When spammers change their tricks, go back to step 2 and update the rules by hand.</p>
+  </section>
+
+  <section id="try">
+    <h2>Try the rules</h2>
+    <div class="sketch demo">
+      <label for="email">Email text</label>
+      <textarea id="email" rows="5">Congratulations! You are a WINNER. Claim your free prize now: http://win.example</textarea>
+      <div class="buttons">
+        <button id="check" class="action">Check email</button>
+        <button id="spam-sample" class="action plain">Load spam example</button>
+        <button id="ham-sample" class="action plain">Load normal example</button>
+      </div>
+      <div id="result" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section id="limits">
+    <h2>Where explicit rules struggle</h2>
+    <ul class="limits">
+      <li><strong>Easy to dodge.</strong> Writing “fr3e” instead of “free” slips past a word rule.</li>
+      <li><strong>False alarms.</strong> A friend asking “Are you free tonight?” uses a suspicious word.</li>
+      <li><strong>Growing upkeep.</strong> Every new trick needs a new rule, and rules can start to conflict.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>Made for our AI web project.</p>
+  <div class="signature sketch">
+    <span class="name">Abdallah Mohamed Sayed</span>
+    <span class="grade" lang="ar" dir="rtl">الصف الثاني بكالوريا</span>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
